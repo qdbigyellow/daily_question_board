@@ -1,4 +1,4 @@
 {
-  "timestamp": "2026-12-15 06:07:25 UTC",
-  "response": "Here are"
+  "timestamp": "2026-12-16 04:05:49 UTC",
+  "response": "Here are three multiple-choice questions tailored to your exact specifications, covering AWS Architecture, Terraform, and Python.\n\n---\n\n### Question 1: AWS Architect (Intermediate Level)\n**Topic:** High Availability and Fault Tolerance\n\n**Question:**\nA company hosts a mission-critical web application on AWS. The application runs on an Auto Scaling group of Amazon EC2 instances behind an Application Load Balancer (ALB), backed by a Multi-AZ Amazon Aurora MySQL database. During a routine disaster recovery drill, the primary database instance experiences a simulated failure. While the Aurora Multi-AZ failover completes successfully within a minute, the application tier experiences a massive spike in HTTP 500 errors and connection timeouts *after* the database is healthy again. \n\nWhich architectural change should the solutions architect implement to prevent this behavior during future failovers?\n\n*"
 }
