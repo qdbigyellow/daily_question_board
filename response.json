@@ -1,4 +1,4 @@
 {
-  "timestamp": "2026-12-22 16:28:59 UTC",
-  "response": null
+  "timestamp": "2026-12-23 16:17:24 UTC",
+  "response": "Here are the three multiple-choice questions tailored to your specifications.\n\n---\n\n### Question 1: AWS Architect (Intermediate Level)\n**Topic:** High Availability and Database Architecture\n\n**Question:**\nAn e-commerce application is deployed across multiple Availability Zones (AZs) in a single AWS Region behind an Application Load Balancer. The application uses an Amazon RDS MySQL Multi-AZ deployment for the database. During a routine failover test, the engineering team notices that while the web tier recovers quickly, database connections from the application timeout for several minutes before stabilizing. \n\nWhich of the following architectural changes"
 }
